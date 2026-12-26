@@ -1,0 +1,11 @@
+# segredos
+.env
+.env.local
+.env.production
+.env.development
+
+# segredos
+.env.*
+!.env.example
+!.env.exemple
+secrets.toml
